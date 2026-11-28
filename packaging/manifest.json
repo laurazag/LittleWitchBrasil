@@ -1,0 +1,7 @@
+{
+  "name": "Little_Witch_Brasil_PTBR",
+  "version_number": "0.1.0",
+  "website_url": "https://github.com/laurazag/LittleWitchBrasil",
+  "description": "Brazilian Portuguese translation for Steam 7.5.0.0. Native language selector, accented fonts and community splashscreen. English remains available. Loads in memory without replacing game files.",
+  "dependencies": ["BepInEx-BepInExPack-5.4.2305"]
+}
